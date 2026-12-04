@@ -58,9 +58,9 @@ pip install -e .
 
 ## 🚀 Getting Started
 
-To help you get familiar with the pipeline, we provide two tutorials.
-
-1. **Colab Tutorial:** Open the [pyDANT Colab demo](https://colab.research.google.com/github/jiumao2/pyDANT/blob/master/pyDANT_colab_demo.ipynb) to run pyDANT in a browser without local setup or pre-downloading data.
+1. **Colab tutorials**
+   - [**pyDANT demo**](https://colab.research.google.com/github/jiumao2/pyDANT/blob/master/pyDANT_colab_demo.ipynb) — Try pyDANT with a ready-to-use example dataset.
+   - [**SpikeInterface + pyDANT**](https://colab.research.google.com/github/jiumao2/pyDANT/blob/master/pyDANT_spikeinterface_mouse_colab.ipynb) — Load Kilosort results in SpikeInterface and track neurons with pyDANT.
 2. **Documentation Tutorial:** Download the [example dataset for pyDANT](https://figshare.com/articles/dataset/Example_Dataset_for_pyDANT/30596303), then follow the [Python tutorial](https://dant.readthedocs.io/en/latest/Tutorials_Python.html) to run pyDANT locally or process your own recordings.
 
 If you encounter any bugs, have questions, or want to suggest a feature, please [open an issue](https://github.com/jiumao2/pyDANT/issues). We look forward to your feedback!
